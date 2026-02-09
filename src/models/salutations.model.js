@@ -13,7 +13,7 @@ const getSalutations = async () => {
         throw erreur;
     }
 }
-const liste_pour_langue  = async (code_langue) => {
+const liste_pour_langue = async (code_langue) => {
     const requete = 'SELECT message FROM salutations WHERE code_langue = ?'; 
 
     try {
