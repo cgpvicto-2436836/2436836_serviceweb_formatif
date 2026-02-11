@@ -1,0 +1,1 @@
+import pokemonModel from '../models/pokemon.models.js';

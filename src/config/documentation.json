@@ -1,0 +1,64 @@
+{
+    "openapi": "3.1.0",
+    "info":{
+        "title": "Démo API",
+        "version": "1.0.0"
+    },
+    "servers": [
+        {
+            "url": "http://localhost:3000/",
+            "description": "Serveur de développement"
+        },
+        {
+            "url": "http://api.profs.ca",
+            "description": "Serveur en ligne"
+        }
+    ],
+    "paths": {
+        "/api": {
+            "get": {
+                "summary": "Message de bienvenue",
+                "tags": ["Accueil"],
+                "responses": {
+                    "200": {
+                        "description": "Retourne un message de bienvenue",
+                        "content": {
+                            "text/html": {
+                                "example": "<h1>Mon premier serveur web sur express !</h1>"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/pokemons/:id" :{
+            "get":{
+                "summary":"Afficher un pokemon selon son id",
+                "tags":["Pokemon"],
+                "description":"Afficher un pokemon selon son id",
+                "parameters": [
+                    {
+                        "in": "query",
+                        "name": "id",
+                        "description": "Code souhaité",
+                        "schema": {
+                            "type": "int"
+                        },
+                        "required": false
+                    }
+                ],
+                "responses":{
+                    "200": {
+                        "description": "Retourne un message de bienvenue",
+                        "content": {
+                            "text/html": {
+                                "type": "VARCHAR()",
+                                "example": "<h1>Blaziken</h1>"
+                            }
+                        }
+                    }
+                }
+            }      
+        }
+    }
+}

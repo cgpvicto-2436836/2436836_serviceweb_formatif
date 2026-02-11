@@ -1,21 +1,20 @@
 {
-  "name": "formatif_formel",
+  "name": "pokemon",
   "version": "1.0.0",
-  "description": "formatif_formel pour le cours de Service Web",
+  "description": "pokemon",
+  "license": "ISC",
+  "author": "Maxime Vallièrs",
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js"
+    "start": "nodemon index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
     "dotenv": "^17.2.4",
-    "express": "^4.22.1",
-    "morgan": "^1.10.0",
-    "mysql2": "^3.16.3"
+    "express": "^5.2.1",
+    "morgan": "^1.10.1",
+    "mysql2": "^3.17.0",
+    "swagger-ui-express": "^5.0.1"
   },
   "devDependencies": {
     "nodemon": "^3.1.11"
